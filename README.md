@@ -2,16 +2,16 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-free-dev-tools/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-90-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-92-orange.svg)]()
 
-> Free dev tools: 90 free developer tools for API testing, everyday utilities, code playgrounds, databases and infrastructure - no credit card required. For developers who want useful tools without a paywall; every entry is verified before listing, one line per entry.
+> Free dev tools: 92 free developer tools for API testing, everyday utilities, code playgrounds, databases and infrastructure - no credit card required. For developers who want useful tools without a paywall; every entry is verified before listing, one line per entry.
 
 ## Why This List - Free Developer Tools With No Credit Card
 The natural sequel to awesome-free-llm-apis - same promise ("free, no card"), wider topic, and none of the rate-limit checking that made the first list heavy.
 
 ## Contents
-- [API and Testing](#api-and-testing) (27)
-- [Everyday Utilities](#everyday-utilities) (52)
+- [API and Testing](#api-and-testing) (28)
+- [Everyday Utilities](#everyday-utilities) (53)
 - [Code Playgrounds](#code-playgrounds) (6)
 - [Databases and Infra](#databases-and-infra) (5)
 - [Related Lists](#related-lists)
@@ -48,6 +48,7 @@ The natural sequel to awesome-free-llm-apis - same promise ("free, no card"), wi
 | [Google Workspace MCP](https://github.com/taylorwilsdon/google_workspace_mcp) | Free MIT MCP server that lets AI assistants use Gmail, Drive, Calendar, Docs and Sheets with your own Google OAuth client |
 | [Pentest Swarm AI](https://github.com/Armur-Ai/Pentest-Swarm-AI) | Free AGPL self-hosted AI pentester that exploits and proves web app and API findings, runs on your own model or local Ollama |
 | [AI Cost Query](https://aicostquery.com) | One JSON API for current AI model prices with sources, free beta with no API key needed |
+| [Xora](https://xora.sh/) | Cloud FFmpeg API with a REST endpoint and MCP server, free plan with 25 credits a month and no card |
 
 ## Everyday Utilities
 | Tool | What it does |
@@ -104,6 +105,7 @@ The natural sequel to awesome-free-llm-apis - same promise ("free, no card"), wi
 | [Toolblip](https://toolblip.com/) | 440 free developer tools in your browser, JSON, Base64, QR codes and more, no sign-up, nothing uploaded |
 | [HtmlDrag](https://htmldrag.com/editors) | Browser-based visual HTML editor and 100+ free client-side web and email utilities (Gmail 102 KB checker, dark mode preview, CSS inliner, accessibility checker) - no sign-up required for core tools |
 | [RedactMint](https://redactmint.pages.dev/) | Redact emails, API keys, JWTs, credit cards, SSNs, logs, CSVs and .env files before pasting into ChatGPT or Claude, with local reversible restore - 100% in-browser, zero uploads, no sign-up |
+| [DevPocketKnife](https://devpocketknife.com/) | Free browser tools for JSON, JWT, regex, images and PDFs, no sign-up, nothing uploaded, works offline |
 
 ## Code Playgrounds
 
