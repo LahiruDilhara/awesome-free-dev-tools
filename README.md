@@ -92,7 +92,7 @@ The natural sequel to awesome-free-llm-apis - same promise ("free, no card"), wi
 | [Freebuff](https://freebuff.com) | Free unlimited AI coding agent on desktop, terminal and browser, no credit card or API key |
 | [EveryTool.One](https://everytool.one) | 10,606 free browser tools across 12 categories including 2,850 developer tools, no sign-up, no daily limit, nothing uploaded, works offline |
 | [Toolstack](https://tools.wordtk.com) | 111 free bilingual browser tools for JSON, encoding, text, images and PDF, no sign-up, nothing uploaded |
-| [IAP Screenshot Check](https://iapscreenshot.com/) | Client-side App Store IAP review screenshot dimension validator — zero upload, no signup, free |
+| [IAP Screenshot Check](https://iapscreenshot.com/) | Client-side App Store IAP review screenshot dimension validator - zero upload, no signup, free |
 | [Tools360Pro PDF to Excel Converter](https://tools360pro.com/tools/pdf-to-excel.html) | Convert PDF tables to a real .xlsx file in the browser, with a preview editor to fix cells, free, no sign-up |
 | [DevToolBox](https://zapbits.xyz/tools/) | 374 free browser developer tools for JSON, encoding, crypto, SQL, regex and more, no sign-up, data stays in the browser |
 | [DevLune](https://devlune.is-a.si) | 32 free browser developer tools for JSON, encoding, regex, JWT and hashes, no account, nothing uploaded, open source (MIT) |
@@ -130,16 +130,16 @@ The natural sequel to awesome-free-llm-apis - same promise ("free, no card"), wi
 
 ## Related Lists
 
-- [awesome-free-llm-apis](https://github.com/amardeeplakshkar/awesome-free-llm-apis) - best free LLM APIs with no credit card required
-- [awesome-free-ai-tools](https://github.com/amardeeplakshkar/awesome-free-ai-tools) - free AI tools
-- [awesome-free-hosting](https://github.com/amardeeplakshkar/awesome-free-hosting) - free hosting services
-- [awesome-no-signup-tools](https://github.com/amardeeplakshkar/awesome-no-signup-tools) - tools with no sign-up
-- [awesome-browser-extensions](https://github.com/amardeeplakshkar/awesome-browser-extensions) - browser extensions for developers
-- [awesome-open-source-alternatives](https://github.com/amardeeplakshkar/awesome-open-source-alternatives) - open source alternatives
-- [awesome-remote-coding-agents](https://github.com/amardeeplakshkar/awesome-remote-coding-agents) - remote coding agents
-- [awesome-cursor-coding-plugins](https://github.com/amardeeplakshkar/awesome-cursor-coding-plugins) - Cursor coding plugins
-- [awesome-github-profile-tools](https://github.com/amardeeplakshkar/awesome-github-profile-tools) - GitHub profile tools
-- [awesome-coding-agent-video-tools](https://github.com/amardeeplakshkar/awesome-coding-agent-video-tools) - video tools for coding agents
+- [awesome-free-llm-apis](https://github.com/amardeeplakshkar/awesome-free-llm-apis) - 60 best free LLM APIs with no credit card required
+- [awesome-free-ai-tools](https://github.com/amardeeplakshkar/awesome-free-ai-tools) - 65 free AI tools
+- [awesome-free-hosting](https://github.com/amardeeplakshkar/awesome-free-hosting) - 41 free hosting services
+- [awesome-no-signup-tools](https://github.com/amardeeplakshkar/awesome-no-signup-tools) - 173 tools with no sign-up
+- [awesome-browser-extensions](https://github.com/amardeeplakshkar/awesome-browser-extensions) - 57 browser extensions for developers
+- [awesome-open-source-alternatives](https://github.com/amardeeplakshkar/awesome-open-source-alternatives) - 55 open source alternatives
+- [awesome-remote-coding-agents](https://github.com/amardeeplakshkar/awesome-remote-coding-agents) - 60 remote coding agents
+- [awesome-cursor-coding-plugins](https://github.com/amardeeplakshkar/awesome-cursor-coding-plugins) - 39 Cursor coding plugins
+- [awesome-github-profile-tools](https://github.com/amardeeplakshkar/awesome-github-profile-tools) - 43 GitHub profile tools
+- [awesome-coding-agent-video-tools](https://github.com/amardeeplakshkar/awesome-coding-agent-video-tools) - 65 video tools for coding agents
 
 ## Contributing
 See CONTRIBUTING.md. The short version: fork this repo, add your entry as one line in the right table, open a pull request. Rules: the tool must be free, no credit card required. No trial-only tools. One entry per tool.
