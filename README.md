@@ -2,16 +2,16 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-free-dev-tools/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-94-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-95-orange.svg)]()
 
-> Free dev tools: 94 free developer tools for API testing, everyday utilities, code playgrounds, databases and infrastructure - no credit card required. For developers who want useful tools without a paywall; every entry is verified before listing, one line per entry.
+> Free dev tools: 95 free developer tools for API testing, everyday utilities, code playgrounds, databases and infrastructure - no credit card required. For developers who want useful tools without a paywall; every entry is verified before listing, one line per entry.
 
 ## Why This List - Free Developer Tools With No Credit Card
 The natural sequel to awesome-free-llm-apis - same promise ("free, no card"), wider topic, and none of the rate-limit checking that made the first list heavy.
 
 ## Contents
 - [API and Testing](#api-and-testing) (29)
-- [Everyday Utilities](#everyday-utilities) (54)
+- [Everyday Utilities](#everyday-utilities) (55)
 - [Code Playgrounds](#code-playgrounds) (6)
 - [Databases and Infra](#databases-and-infra) (5)
 - [Related Lists](#related-lists)
@@ -108,6 +108,7 @@ The natural sequel to awesome-free-llm-apis - same promise ("free, no card"), wi
 | [RedactMint](https://redactmint.pages.dev/) | Redact emails, API keys, JWTs, credit cards, SSNs, logs, CSVs and .env files before pasting into ChatGPT or Claude, with local reversible restore - 100% in-browser, zero uploads, no sign-up |
 | [DevPocketKnife](https://devpocketknife.com/) | Free browser tools for JSON, JWT, regex, images and PDFs, no sign-up, nothing uploaded, works offline |
 | [DevBench](https://www.devbench.co.in/) | 190+ free browser developer tools for JSON, JWT, regex, hashing and PDFs, no sign-up, nothing uploaded |
+| [ChainKit](https://chainkit-2bz.pages.dev/) | Free browser utilities for Ethereum and EVM developers - unit conversion, gas cost estimates, Keccak-256, function selectors, EIP-55 checksums and ABI formatting, no sign-up and no wallet connection |
 
 ## Code Playgrounds
 
