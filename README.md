@@ -109,6 +109,7 @@ The natural sequel to awesome-free-llm-apis - same promise ("free, no card"), wi
 | [DevPocketKnife](https://devpocketknife.com/) | Free browser tools for JSON, JWT, regex, images and PDFs, no sign-up, nothing uploaded, works offline |
 | [DevBench](https://www.devbench.co.in/) | 190+ free browser developer tools for JSON, JWT, regex, hashing and PDFs, no sign-up, nothing uploaded |
 | [ChainKit](https://chainkit-2bz.pages.dev/) | Free browser utilities for Ethereum and EVM developers - unit conversion, gas cost estimates, Keccak-256, function selectors, EIP-55 checksums and ABI formatting, no sign-up and no wallet connection |
+| [Zetrenoid](https://zetrenoid.com/) | Free tools to clean, validate, merge, split and convert CSV, Excel, JSONL, Parquet and SQLite files, no sign-up |
 
 ## Code Playgrounds
 
