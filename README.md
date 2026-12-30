@@ -2,16 +2,16 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-free-dev-tools/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-95-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-96-orange.svg)]()
 
-> Free dev tools: 95 free developer tools for API testing, everyday utilities, code playgrounds, databases and infrastructure - no credit card required. For developers who want useful tools without a paywall; every entry is verified before listing, one line per entry.
+> Free dev tools: 96 free developer tools for API testing, everyday utilities, code playgrounds, databases and infrastructure - no credit card required. For developers who want useful tools without a paywall; every entry is verified before listing, one line per entry.
 
 ## Why This List - Free Developer Tools With No Credit Card
 The natural sequel to awesome-free-llm-apis - same promise ("free, no card"), wider topic, and none of the rate-limit checking that made the first list heavy.
 
 ## Contents
 - [API and Testing](#api-and-testing) (29)
-- [Everyday Utilities](#everyday-utilities) (55)
+- [Everyday Utilities](#everyday-utilities) (56)
 - [Code Playgrounds](#code-playgrounds) (6)
 - [Databases and Infra](#databases-and-infra) (5)
 - [Related Lists](#related-lists)
@@ -45,7 +45,7 @@ The natural sequel to awesome-free-llm-apis - same promise ("free, no card"), wi
 | [GrowthBook local feature flags](https://docs.growthbook.io/guides-for-agents/local-feature-flags-typescript) | Type-safe feature flags from a local flags.ts file with the open-source SDK, no account, API key or network calls |
 | [Firecrawl Keyless](https://www.firecrawl.dev/) | Search, scrape and interact with the web with no API key or account, free within a daily per-IP cap |
 | [Agentrail](https://www.agentrail.co/) | Analytics, evals and access control for the AI agents using your product, free forever plan with 1M events a month and no card |
-| [Google Workspace MCP](https://github.com/taylorwilsdon/google_workspace_mcp) | Free MIT MCP server that lets AI assistants use Gmail, Drive, Calendar, Docs and Sheets with your own Google OAuth client |
+| [Google Workspace MCP](https://github.com/taylorwilsdon/google_workspace_MCP. || Free MIT MCP server that lets AI assistants use Gmail, Drive, Calendar, Docs and Sheets with your own Google OAuth client |
 | [Pentest Swarm AI](https://github.com/Armur-Ai/Pentest-Swarm-AI) | Free AGPL self-hosted AI pentester that exploits and proves web app and API findings, runs on your own model or local Ollama |
 | [AI Cost Query](https://aicostquery.com) | One JSON API for current AI model prices with sources, free beta with no API key needed |
 | [Xora](https://xora.sh/) | Cloud FFmpeg API with a REST endpoint and MCP server, free plan with 25 credits a month and no card |
@@ -108,12 +108,12 @@ The natural sequel to awesome-free-llm-apis - same promise ("free, no card"), wi
 | [RedactMint](https://redactmint.pages.dev/) | Redact emails, API keys, JWTs, credit cards, SSNs, logs, CSVs and .env files before pasting into ChatGPT or Claude, with local reversible restore - 100% in-browser, zero uploads, no sign-up |
 | [DevPocketKnife](https://devpocketknife.com/) | Free browser tools for JSON, JWT, regex, images and PDFs, no sign-up, nothing uploaded, works offline |
 | [DevBench](https://www.devbench.co.in/) | 190+ free browser developer tools for JSON, JWT, regex, hashing and PDFs, no sign-up, nothing uploaded |
-| [ChainKit](https://chainkit-2bz.pages.dev/) | Free browser utilities for Ethereum and EVM developers - unit conversion, gas cost estimates, Keccak-256, function selectors, EIP-55 checksums and ABI formatting, no sign-up and no wallet connection |
+| [ChainKit](https://chainkit-2bz.pages.dev/) | Free browser utilities for Ethereum and EVM developers - unit conversion, gas cost estimates, Keccak-256, function selectors, EIP-55 checksums and ABI formatting, no sign-up and no wallet
+connection |
+| [ReMynd](https://remyndai.com) | Local photographic memory for your computer and AI agents - capture, search and ask questions about your screen history on the free plan, works with Claude Code, Codex and MCP. |
 
 ## Code Playgrounds
-
-
-| Tool | What it does |
+| Tool | What itdoes |
 | --- | --- |
 | [CodePen](https://codepen.io/) | Frontend playground with live preview |
 | [JSFiddle](https://jsfiddle.net/) | Test and share code snippets quickly |
